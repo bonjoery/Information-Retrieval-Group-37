@@ -1,0 +1,14 @@
+# Retrieval (steps 00-03, 06-07): CPU only
+bm25s==0.3.16          # version that wrote the index (wiki_index_bm25/params.index.json)
+PyStemmer
+numpy
+scipy                  # paired t-tests
+tqdm
+# End-to-end Search-o1 (steps 04-05): GPU, same versions as upstream Search-o1
+torch==2.5.1
+transformers==4.46.1
+sentencepiece==0.2.0
+vllm==0.6.4
+nltk==3.9.1
+pyext==0.7
+# The exact cluster environment is users/jkampman/venvbm25 (see README, "Environment").

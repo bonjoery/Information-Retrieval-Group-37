@@ -1,0 +1,17 @@
+# data, indexes, model weights and run outputs stay on the cluster
+results/*
+!results/.gitkeep
+logs/*
+!logs/.gitkeep
+index/
+wiki_index_bm25/
+third_party/
+runs_prf/
+cache/
+outputs/
+data/
+*.jsonl
+*.run
+__pycache__/
+*.pyc
+.env
